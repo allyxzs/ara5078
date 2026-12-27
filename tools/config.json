@@ -1,0 +1,33 @@
+{
+ "n": 5078,
+ "name": "Illustrated Fanzines Guide",
+ "function": "Interactive illustrated fanzines guide with educational guidance, myths and truths and FAQs",
+ "palette": "#f4a261",
+ "layout": "reel",
+ "port": 50780,
+ "defaults": [
+  22.0,
+  5.5,
+  1.0,
+  6.0
+ ],
+ "result": [
+  16.5,
+  2.75,
+  11.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (fanzine issues)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 20 h56 v80 H32 Z M32 20 l-10 10 v70 h10 M44 44 h32 M44 60 h32 M44 76 h20\" fill=\"none\" stroke=\"#f4a261\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M88 20 l14 14\" stroke=\"#f4a261\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
