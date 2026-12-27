@@ -1,0 +1,10 @@
+name: ara5078
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Illustrated Fanzines Guide — Interactive illustrated fanzines guide with educational guidance, myths and truths and FAQs (ARA 5078, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5078:
+    main: src/main.cr
